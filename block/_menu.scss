@@ -1,0 +1,180 @@
+.menu-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+
+ 
+  .burger-image {
+    margin:  0 auto;
+    position: relative;
+    margin-bottom: 40px;
+
+    img {
+      width: 100%;
+      margin: auto;
+      max-width: 500px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .menu-label {
+      position: absolute;
+      bottom: 20px;
+      margin: auto;
+      left: 50%;
+      // transform: translateX(-50%);
+      background-color: #ff6b35;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+  }
+
+
+  .menu-card-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+
+    .menu-card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      width: 260px;
+      padding: 20px;
+      text-align: left;
+      position: relative;
+      transition: 0.3s ease;
+
+      &:hover {
+        // transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      h3 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #222;
+      }
+
+      p {
+        font-size: 14px;
+        color: #777;
+        line-height: 1.5;
+        margin-bottom: 15px;
+      }
+
+      .rating {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 15px;
+
+        span {
+          font-size: 15px;
+          font-weight: 600;
+        }
+
+        .price {
+          color: #ff6b35;
+          font-size: 16px;
+          font-weight: 700;
+        }
+      }
+
+      button {
+        position: absolute;
+        right: 20px;
+        bottom: 20px;
+        background-color: #ff6b35;
+        color: #fff;
+        border: none;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        font-size: 20px;
+        transition: 0.3s;
+
+        &:hover {
+          background-color: #e85d2c;
+        }
+      }
+
+      &.faded {
+        opacity: 0.5;
+        pointer-events: none;
+      }
+    }
+  }
+
+  .see-all-wrapper {
+    text-align: center;
+    margin-top: 50px;
+
+    .see-all {
+      background-color: #ff6b35;
+      color: #fff;
+      border: none;
+      padding: 12px 28px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 6px;
+      transition: 0.3s;
+
+      &:hover {
+        background-color: #e85d2c;
+      }
+    }
+  }
+
+ 
+
+  @media (max-width: 576px) {
+    padding: 30px 10px;
+
+    .burger-image img {
+      max-width: 300px;
+    }
+
+    .menu-card-list {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+
+      .menu-card {
+        width: 90%;
+        text-align: center;
+
+        button {
+          position: static;
+          margin-top: 10px;
+        }
+      }
+    }
+
+    .see-all-wrapper {
+      margin-top: 30px;
+
+      .see-all {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px;
+      }
+    }
+  }
+}
