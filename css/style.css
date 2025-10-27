@@ -38,13 +38,11 @@
   display: flex;
   gap: 25px;
   font-size: 22px;
-  cursor: pointer;
 }
 
 .burger {
   display: none;
   font-size: 28px;
-  cursor: pointer;
 }
 
 @media (max-width: 700px) {
@@ -435,6 +433,7 @@
 }
 .review__right .review__image-wrapper {
   position: relative;
+  width: 90% px;
 }
 .review__right .review__image-wrapper .review__image {
   width: 100%;
@@ -477,27 +476,14 @@
   margin: 0;
 }
 
-@media (max-width: 500px) {
-  .review {
-    flex-direction: column;
-    padding: 60px 25px;
-    gap: 40px;
-    text-align: center;
+@media (max-width: 480px) {
+  .review__image-wrapper .review__image {
+    border-radius: 8px;
+    width: 90%;
   }
-  .review__left .review__text {
-    max-width: 100%;
-  }
-  .review__left .review__author {
-    justify-content: center;
-  }
-  .review__left .review__nav {
-    justify-content: center;
-  }
-  .review__right .review__image-wrapper .order-card {
-    position: static;
-    margin: 20px auto 0;
+  .order-card {
+    padding: 15px;
     width: 100%;
-    max-width: 350px;
   }
 }
 .app-banner {
